@@ -1,0 +1,152 @@
+.achievement-card {
+  margin-bottom: 20px;
+  border: none;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.achievement-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.achievement-card.completed {
+  border: 2px solid #28a745;
+}
+
+.achievement-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.achievement-icon {
+  font-size: 2.5rem;
+  min-width: 50px;
+  text-align: center;
+}
+
+.rarity-badge {
+  padding: 0.5em 1em;
+  font-size: 0.8rem;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.achievement-content {
+  flex: 1;
+}
+
+.achievement-content .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.achievement-content .card-text {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 15px;
+  min-height: 40px;
+}
+
+.achievement-progress {
+  margin-bottom: 15px;
+}
+
+.progress-bar {
+  height: 8px;
+  background-color: #e9ecef;
+  border-radius: 4px;
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+
+.progress-fill {
+  height: 100%;
+  transition: width 0.3s ease, background-color 0.3s ease;
+}
+
+.progress-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.85rem;
+}
+
+.progress-text {
+  color: #666;
+}
+
+.progress-percentage {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.achievement-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.achievement-points {
+  display: flex;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #ffc107;
+  font-weight: 600;
+}
+
+.achievement-points i {
+  margin-right: 5px;
+}
+
+.completion-date {
+  font-size: 0.8rem;
+  color: #666;
+}
+
+/* Rarity-specific styles */
+.achievement-card[data-rarity="legendary"] {
+  background: linear-gradient(135deg, #fff 0%, #fff8e7 100%);
+}
+
+.achievement-card[data-rarity="epic"] {
+  background: linear-gradient(135deg, #fff 0%, #f3e5f5 100%);
+}
+
+.achievement-card[data-rarity="rare"] {
+  background: linear-gradient(135deg, #fff 0%, #e3f2fd 100%);
+}
+
+.achievement-card[data-rarity="common"] {
+  background: linear-gradient(135deg, #fff 0%, #f5f5f5 100%);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .achievement-icon {
+    font-size: 2rem;
+  }
+
+  .achievement-content .card-title {
+    font-size: 1.1rem;
+  }
+
+  .achievement-content .card-text {
+    font-size: 0.85rem;
+  }
+
+  .progress-details {
+    font-size: 0.8rem;
+  }
+} 
